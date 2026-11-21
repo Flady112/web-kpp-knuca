@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laba4</title>
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/fontawesome-free-7.3.1-web/css/all.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a href="#JOURNEY" class="header-link">
+                JOURNEY
+            </a>
+            <div class="sprites_text">
+                <div class="sprite">
+                    <a href="#calculate" class="header-sprite">
+                        <span class="icon icon-calculate"></span>
+                    </a>
+                    <a href="#chat" class="header-sprite">
+                        <span class="icon icon-chat"></span>
+                    </a>
+                    <a href="#navigate" class="header-sprite">
+                        <span class="icon icon-navigate"></span>
+                    </a>
+                </div>
+                <span class="separator">|</span>
+                <p class="header-welcome-text">
+                    Welcome, <a href="#LogIn" class="header-welcome-sign">Log In</a> or <a href="#SignUp" class="header-welcome-sign">Sign Up</a>
+                </p>
+            </div>
+        </header>
+        <main>
+            <div class="SignUpContainer">
+                <div class="SignUpContent">
+                    <div class="Upper-Content">
+                        <div class="title-greenSquare">
+                            <span class="green-square"></span>
+                            <p class="SignUpText">Sign Up</p>
+                        </div>
+                        <a href="#LogIn" class="LogInText">Log In</a>
+                    </div>
+                    <div class="SignBy">
+                        <button type="submit" class="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                            <span class="separator-transparentF"></span>
+                            Facebook
+                        </button>
+                        <button type="submit" class="Google">
+                            <i class="fab fa-google-plus-g"></i>
+                            <span class="separator-transparentG"></span>
+                            Google
+                        </button>
+                    </div>
+                    <div class="horizontal-or">
+                        <hr class="separator-or">
+                        <p class="or">or</p>
+                        <hr class="separator-or">
+                    </div>
+                    <form class="CreateAcc" action="#Create">
+                        <fieldset>
+                            <input type="text" id="FirstName" placeholder="First Name">
+                            <input type="text" id="LastName" placeholder="Last Name">
+                            <input type="text" id="Email" autocomplete="off" placeholder="Email">
+                            <input type="text" id="ChoosePassword" placeholder="Choose Password">
+                            <input type="text" id="ConfirmPassword" placeholder="Confirm Password">
+                            <div class="Terms">
+                                <label for="terms" class="CustomCheckBox">
+                                    <input type="checkbox" id="terms">
+                                    <span class="checkmark"></span>
+                                    Agree our <a href="#Terms&Conditions" class="TermsConditions">Terms & Conditions</a>
+                                </label>
+                            </div>
+                            <button type="submit" class="Create">
+                                Create Account
+                            </button>
+                        </fieldset>
+                    </form>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
