@@ -8,7 +8,7 @@ if ($laundryWeightKg < 9) {
 } else {
     print "Needs medium to large machine.\n";
 };
-$vehicle = "asdasd"; //readline("Enter vehicle name (bus, train, car, helicopter, bicycle): ");
+$vehicle = readline("Enter vehicle name (bus, train, car, helicopter, bicycle): ");
 switch ($vehicle) {
     default:
         print "You've chosen the road less traveled.\n";
